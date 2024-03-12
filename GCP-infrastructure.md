@@ -19,3 +19,10 @@ Setting up a Regional ELB with VM instance group backends is a straightforward p
 Once the VM instance group is set up, the Regional ELB can be configured. This involves specifying the backend VM instance group, setting up health checks to ensure the availability of the VMs, and configuring any advanced features such as session persistence and SSL termination. The Regional ELB will then be ready to handle incoming traffic and distribute it across the backend VM instances.
 
 In conclusion, using a Regional External Application Load Balancer with VM instance group backends offers many benefits for cloud-based applications. It improves performance and availability by evenly distributing the workload across multiple VMs, while also providing advanced features such as session persistence and SSL termination. With its ease of setup and management, a Regional ELB is a valuable tool for any application that requires high availability and scalability.
+
+### Steps
+
+Here is the complete information on setting up the infrastructure step by step.
+* https://cloud.google.com/load-balancing/docs/https/setting-up-reg-ext-https-lb#gcloud.
+
+There are a variety of procedures to set it, for example through the UI GCloud or Terraform
