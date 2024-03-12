@@ -1,4 +1,13 @@
+### Ansible playbooks
+
+Ansible is a popular open-source automation tool used for configuration management, application deployment, and infrastructure orchestration. One of the key features that makes Ansible stand out is its use of playbooks.
+
+Playbooks in Ansible are a way to describe the tasks that need to be performed on a set of hosts. They are written in YAML format, making them easy to read, write, and understand. Playbooks allow users to define the desired state of their infrastructure and Ansible takes care of executing the necessary tasks to achieve that state.
+
+In conclusion, Ansible playbooks are a powerful tool for automating IT processes. They offer a simple and efficient way to manage and configure multiple hosts, saving time and reducing the potential for human error. With its user-friendly syntax, version control support, and extensive module library, Ansible playbooks have become a go-to solution for many organizations looking to streamline their automation processes.
+
 ### Network
+
 ### Subnetwork
 ### Firewall
 ### Instance template
