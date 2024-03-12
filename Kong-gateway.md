@@ -1,4 +1,4 @@
-## KONG
+## KONG:
 <img src="https://github.com/Shahidrox/documents/assets/3455738/d8c44b91-127f-4c09-a2a9-901fe623b360" width="50%">
 
 Kong was first introduced in 2015 as an open-source project by a company called Mashape. It was created to solve the challenges of managing APIs, such as authentication, rate limiting, and logging, in a scalable and efficient manner. In 2019, Mashape rebranded as Kong Inc. and launched a commercial version of Kong, known as Kong Enterprise, to provide additional features and support for enterprise customers.
@@ -11,7 +11,7 @@ In today's digital world, APIs have become a crucial part of application develop
 
 `DOCUMENT URL: https://github.com/Kong/kong`
 
-## Getting Started
+## Getting Started:
 
 1. To start, clone the Docker repository and navigate to the compose folder.
 ```
@@ -30,7 +30,7 @@ The Gateway is now available on the following ports on localhost:
 * `:8001` - configure Kong using Admin API
 * `:8002` - access Kong's management Web UI
 
-## Customise
+## Customise:
 
 * **KONG_DATABASE:** Turn it on to connect to the Postgresql database. `KONG_DATABASE: ${KONG_DATABASE:-on}`
 * **KONG_PG_HOST:** Set the database IP to connect to an external PostgreSQL database. Change `host.docker.internal` to connect the localhost database.
@@ -50,3 +50,13 @@ The Gateway is now available on the following ports on localhost:
     ports:
       - "1337:1337"
 ```
+
+## GitHub Action to Manage Kong Configs in CI/CD Pipelines:
+```
+.
+├── .github
+│   └── workflows
+│       ├── CI.yaml
+│       ├── sync.yaml
+```
+
