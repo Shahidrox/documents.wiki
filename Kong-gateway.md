@@ -32,11 +32,11 @@ The Gateway is now available on the following ports on localhost:
 
 ## Customise
 
-*. KONG_DATABASE: Turn it on to connect to the Postgresql database. `KONG_DATABASE: ${KONG_DATABASE:-on}`
-*. KONG_PG_HOST: Set the database IP to connect to an external PostgreSQL database. Change `host.docker.internal` to connect the localhost database.
-*. KONG_ADMIN_LISTEN: Change `0.0.0.0:8001` to be available only on `127.0.0.1:8001`(Localhost).
-*. "127.0.0.1:8002:8002/tcp": Delete this line. We don't need the Kong Admin UI. Konga will be used for the UI dashboard.
-*. Add Konga in `compose/docker-compose.yml`
+* **KONG_DATABASE:** Turn it on to connect to the Postgresql database. `KONG_DATABASE: ${KONG_DATABASE:-on}`
+* **KONG_PG_HOST:** Set the database IP to connect to an external PostgreSQL database. Change `host.docker.internal` to connect the localhost database.
+* **KONG_ADMIN_LISTEN:** Change `0.0.0.0:8001` to be available only on `127.0.0.1:8001`(Localhost).
+* **"127.0.0.1:8002:8002/tcp":** Delete this line. We don't need the Kong Admin UI. Konga will be used for the UI dashboard.
+* **Add Konga** in `compose/docker-compose.yml`
 ```
   konga:
     container_name: konga
