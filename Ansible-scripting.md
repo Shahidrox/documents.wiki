@@ -6,6 +6,9 @@ Playbooks in Ansible are a way to describe the tasks that need to be performed o
 
 In conclusion, Ansible playbooks are a powerful tool for automating IT processes. They offer a simple and efficient way to manage and configure multiple hosts, saving time and reducing the potential for human error. With its user-friendly syntax, version control support, and extensive module library, Ansible playbooks have become a go-to solution for many organizations looking to streamline their automation processes.
 
+## Directory Layout
+![Best-Practices-—-Ansible-Documentation](https://github.com/Shahidrox/documents/assets/3455738/601681d0-6005-4dd8-98e0-71ba9cf0d5c2)
+
 ## Network
 
 ## Subnetwork
