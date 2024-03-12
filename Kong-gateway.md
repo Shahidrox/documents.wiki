@@ -59,4 +59,85 @@ The Gateway is now available on the following ports on localhost:
 │       ├── CI.yaml
 │       ├── sync.yaml
 ```
+<details>
+  <summary>CI.yaml</summary>
 
+  ```
+    # name: CI
+     
+    on:
+      pull_request:
+        branches: [ main ]
+     
+    jobs:
+      build:
+        runs-on: ubuntu-latest
+     
+        steps:
+        - uses: actions/checkout@v3
+          name: "checkout"
+        - name: decK ping
+          id: decK_ping
+          uses: ./
+          with:
+            command: "ping"
+            options: "--kong-addr ${{ secrets.KONG_ADDR }} --headers ${{ secrets.KONG_HEADERS }}"
+        - name: decK validate
+          id: decK_validate
+          uses: ./
+          with:
+            command: "validate"
+            options: "--kong-addr ${{ secrets.KONG_ADDR }} --headers ${{ secrets.KONG_HEADERS }}" 
+            kong_workspaces: "kong"
+        - name: decK diff
+          id: decK_diff
+          uses: ./
+          with:
+            command: "diff"
+            options: "--kong-addr ${{ secrets.KONG_ADDR }} --headers ${{ secrets.KONG_HEADERS }}" 
+            kong_workspaces: "kong"
+
+  ```
+</details>
+
+
+<details>
+<summary>sync.yaml</summary>
+
+```
+name: Sync
+ 
+on:
+  push:
+    branches: [ main ]
+ 
+jobs:
+  build:
+    runs-on: ubuntu-latest
+ 
+    steps:
+    - uses: actions/checkout@v3
+      name: "checkout"
+    - name: decK ping
+      id: decK_ping
+      uses: ./
+      with:
+        command: "ping"
+        options: "--kong-addr ${{ secrets.KONG_ADDR }} --headers ${{ secrets.KONG_HEADERS }}"
+    - name: decK validate
+      id: decK_validate
+      uses: ./
+      with:
+        command: "validate"
+        options: "--kong-addr ${{ secrets.KONG_ADDR }} --headers ${{ secrets.KONG_HEADERS }}" 
+        kong_workspaces: "kong"
+    - name: decK sync
+      id: decK_sync
+      uses: ./
+      with:
+        command: "sync"
+        options: "--kong-addr ${{ secrets.KONG_ADDR }} --headers ${{ secrets.KONG_HEADERS }}" 
+        kong_workspaces: "kong"
+
+```
+</details>
